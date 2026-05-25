@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=Figtree:wght@300;400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand-green: #4A5E35;
+  --brand-dark: #1A1A1A;
+  --brand-cream: #F5F5F3;
+}
+
+body {
+  background-color: var(--brand-dark);
+  color: var(--brand-cream);
+  font-family: 'Figtree', sans-serif;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #111; }
+::-webkit-scrollbar-thumb { background: #333; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--brand-green); }
